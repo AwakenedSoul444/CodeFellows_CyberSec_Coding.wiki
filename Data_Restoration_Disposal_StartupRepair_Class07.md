@@ -1,0 +1,7 @@
+SSDs are more reliable than conventional HDDs and this is due to them not running on physical discs rather its all embedded state LC form factor. Though SSDs are less likely to fail than an HDD, nothing in current technology is completely future proof. There aren't as many tell tale signs with a failing SSD as there are with HDDs but some of the things to look at would be the data blocks. We can check these to ensure storage integrity, we can also run into certain symptoms such as random crashes of the OS, applications, or other PC failures. HDDs will have these issues and much more, they can also end up writing slower to the disc or even fail to read/write. Its important to back up the devices if theyre nearing EOL to save any sensitive information.
+
+We can use DBAN to completely nuke a drive which is useful if we are going to sell or destroy it. This increases the likelihood of data being unable to be restored by data pirates or hackers. Information can be restored but with the right method of disposal and destruction, we can ensure our sensitive information cannot be restored by any means.
+
+#Things I want to know more about
+
+Can DBAN make data completely non restorable? Since the drives aren't being physically pulverized I was wondering if the software can actually make data 100% nuked and non recoverable.
