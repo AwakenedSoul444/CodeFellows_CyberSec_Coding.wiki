@@ -1,0 +1,5 @@
+The importance of learning how to work with Amazon AWS virtualization cannot be expressed enough. For many organizations that don't have available capital to deploy physical servers, machines, or other office equipment, AWS can be an excellent way to reduce operations cost on startup. AWS uses a pay as you go model so you can use the capabilities of AWS as much as you can afford. For many large scale organizations, or even startup business Learning to deploy AWS can be a competitive model for operating. It's enhanced cloud security offers many layers of protection from a standard hardware deployed machine, though nothing can be 100% secure. The need for business to stay live or begin expansion at a reduced cost for nearly instant deployment of an entire IT setup can be a real tempting motivator to go the AWS route. Whatever the reason there are many benefits to learning AWS for personal and business purposes.
+
+
+
+##Things I want to know more about
